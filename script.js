@@ -146,7 +146,7 @@ const ashokaCourses = [
 //     links: [],
   },
   {
-    name: "Microeconomics (1-Yr MA)",
+    name: "Applied Microeconomics",
     term: "Monsoon 2026",
     links: [
       { label: "syllabus", url: "teaching/micro_ashoka_syllabus.pdf" },
